@@ -21,3 +21,8 @@ h1, h2{
   filter: drop-shadow(0.02em 0.05em 0.04em rgb(206, 206, 206));
   font-family: Consolas;
 }
+
+p{
+  font-family: Consolas;
+  color: white
+}
