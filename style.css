@@ -26,3 +26,7 @@ p{
   font-family: Consolas;
   color: white
 }
+
+.card {
+  padding: 2em;
+}
